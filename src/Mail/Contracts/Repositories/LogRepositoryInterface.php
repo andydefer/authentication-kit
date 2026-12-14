@@ -18,12 +18,12 @@ interface LogRepositoryInterface
     /**
      * Log a successful registration event.
      *
-     * @param  int  $authId  The ID of the authenticated user/entity
+     * @param  int|string  $authId  The ID of the authenticated user/entity
      * @param  string  $modelClass  The class name of the authenticatable model
      * @param  bool  $withToken  Whether a token was generated during registration
      */
     public function logRegistrationSuccess(
-        int $authId,
+        int|string $authId,
         string $modelClass,
         bool $withToken,
     ): void;
@@ -44,12 +44,12 @@ interface LogRepositoryInterface
     /**
      * Log a successful login event.
      *
-     * @param  int  $authId  The ID of the authenticated user/entity
+     * @param  int|string  $authId  The ID of the authenticated user/entity
      * @param  string  $modelClass  The class name of the authenticatable model
      * @param  string  $email  The email used for login
      */
     public function loginSuccess(
-        int $authId,
+        int|string $authId,
         string $modelClass,
         string $email,
     ): void;
@@ -72,12 +72,12 @@ interface LogRepositoryInterface
     /**
      * Log a successful logout event.
      *
-     * @param  int  $authId  The ID of the authenticated user/entity
+     * @param  int|string  $authId  The ID of the authenticated user/entity
      * @param  string  $modelClass  The class name of the authenticatable model
      * @param  string  $email  The email of the user who logged out
      */
     public function logoutSuccess(
-        int $authId,
+        int|string $authId,
         string $modelClass,
         string $email,
     ): void;
@@ -165,12 +165,12 @@ interface LogRepositoryInterface
     /**
      * Log a successful email update event.
      *
-     * @param  int  $authId  The ID of the authenticated user/entity
+     * @param  int|string  $authId  The ID of the authenticated user/entity
      * @param  string  $modelClass  The class name of the authenticatable model
      * @param  string  $newEmail  The new email address
      */
     public function logEmailUpdateSuccess(
-        int $authId,
+        int|string $authId,
         string $modelClass,
         string $newEmail,
     ): void;
@@ -178,13 +178,13 @@ interface LogRepositoryInterface
     /**
      * Log a failed email update event.
      *
-     * @param  int  $authId  The ID of the authenticated user/entity
+     * @param  int|string  $authId  The ID of the authenticated user/entity
      * @param  string  $modelClass  The class name of the authenticatable model
      * @param  string  $error  The error message
      * @param  ErrorType  $errorType  The type of error that occurred
      */
     public function logEmailUpdateFailure(
-        int $authId,
+        int|string $authId,
         string $modelClass,
         string $error,
         ErrorType $errorType,
@@ -193,13 +193,13 @@ interface LogRepositoryInterface
     /**
      * Log a two-factor OTP sent event.
      *
-     * @param  int  $authId  The ID of the authenticated user/entity
+     * @param  int|string  $authId  The ID of the authenticated user/entity
      * @param  string  $modelClass  The class name of the authenticatable model
      * @param  string  $purpose  The sensitive action purpose that required 2FA
      * @param  bool  $success  Whether the OTP was sent successfully
      */
     public function logTwoFactorSent(
-        int $authId,
+        int|string $authId,
         string $modelClass,
         string $purpose,
         bool $success,
@@ -208,13 +208,13 @@ interface LogRepositoryInterface
     /**
      * Log a two-factor OTP verified event.
      *
-     * @param  int  $authId  The ID of the authenticated user/entity
+     * @param  int|string  $authId  The ID of the authenticated user/entity
      * @param  string  $modelClass  The class name of the authenticatable model
      * @param  string  $purpose  The sensitive action purpose that required 2FA
      * @param  bool  $success  Whether the OTP was verified successfully
      */
     public function logTwoFactorVerified(
-        int $authId,
+        int|string $authId,
         string $modelClass,
         string $purpose,
         bool $success,

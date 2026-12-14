@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "260d73dd356e6b180643fe39312ae567",
+    "content-hash": "feb8c4717b2e6e7b90900435c477303a",
     "packages": [
         {
             "name": "andydefer/algo-kit",
@@ -525,22 +525,22 @@
         },
         {
             "name": "andydefer/laravel-nemesis",
-            "version": "v1.24.0",
+            "version": "v1.24.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/andydefer/laravel-nemesis.git",
-                "reference": "2bb48254ed7323d2a264a113e62deaf41d24494f"
+                "reference": "8044787e0d8bcc0913590354a7635f1703457cc0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/andydefer/laravel-nemesis/zipball/2bb48254ed7323d2a264a113e62deaf41d24494f",
-                "reference": "2bb48254ed7323d2a264a113e62deaf41d24494f",
+                "url": "https://api.github.com/repos/andydefer/laravel-nemesis/zipball/8044787e0d8bcc0913590354a7635f1703457cc0",
+                "reference": "8044787e0d8bcc0913590354a7635f1703457cc0",
                 "shasum": ""
             },
             "require": {
                 "andydefer/data-validator": "^1.0.4",
                 "andydefer/laravel-directive": "^3.67.18",
-                "andydefer/laravel-repository": "^2.17.37",
+                "andydefer/laravel-repository": "^2.17.38",
                 "jenssegers/agent": "^2.6",
                 "laravel/framework": "^12.0|^13.0|^14.0|^15.0",
                 "php": ">=8.1"
@@ -575,27 +575,27 @@
             "description": "Nemesis: Multi-model token-based authentication for Laravel",
             "support": {
                 "issues": "https://github.com/andydefer/laravel-nemesis/issues",
-                "source": "https://github.com/andydefer/laravel-nemesis/tree/v1.24.0"
+                "source": "https://github.com/andydefer/laravel-nemesis/tree/v1.24.1"
             },
-            "time": "2026-11-01T05:45:26+00:00"
+            "time": "2026-11-28T11:54:10+00:00"
         },
         {
             "name": "andydefer/laravel-notification",
-            "version": "v1.23.1",
+            "version": "v1.23.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/andydefer/laravel-notification.git",
-                "reference": "2d8fff612dad1cd1f925feca94a1a9e68414d093"
+                "reference": "a2b3a21f89b5e29a690d82b7f201c7feb9bd9757"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/andydefer/laravel-notification/zipball/2d8fff612dad1cd1f925feca94a1a9e68414d093",
-                "reference": "2d8fff612dad1cd1f925feca94a1a9e68414d093",
+                "url": "https://api.github.com/repos/andydefer/laravel-notification/zipball/a2b3a21f89b5e29a690d82b7f201c7feb9bd9757",
+                "reference": "a2b3a21f89b5e29a690d82b7f201c7feb9bd9757",
                 "shasum": ""
             },
             "require": {
-                "andydefer/laravel-nemesis": "^1.24.0",
-                "andydefer/laravel-task": "^4.15.37",
+                "andydefer/laravel-nemesis": "^1.24.1",
+                "andydefer/laravel-task": "^4.15.38",
                 "google/apiclient": "^2.20",
                 "minishlink/web-push": "^11.0",
                 "php": "^8.2",
@@ -637,26 +637,26 @@
             "description": "Extensible polymorphic notification system for Laravel with multi-channel support (Mail, Database, SMS, WhatsApp, etc.)",
             "support": {
                 "issues": "https://github.com/andydefer/laravel-notification/issues",
-                "source": "https://github.com/andydefer/laravel-notification/tree/v1.23.1"
+                "source": "https://github.com/andydefer/laravel-notification/tree/v1.23.2"
             },
-            "time": "2026-11-12T11:56:36+00:00"
+            "time": "2026-11-28T11:56:14+00:00"
         },
         {
             "name": "andydefer/laravel-otp",
-            "version": "v1.3.21",
+            "version": "v1.3.22",
             "source": {
                 "type": "git",
                 "url": "https://github.com/andydefer/laravel-otp.git",
-                "reference": "cf9864921473a1c0137d62bb47bf923b9750df57"
+                "reference": "387284ce87488398dea992f9e7781f707f6f1af4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/andydefer/laravel-otp/zipball/cf9864921473a1c0137d62bb47bf923b9750df57",
-                "reference": "cf9864921473a1c0137d62bb47bf923b9750df57",
+                "url": "https://api.github.com/repos/andydefer/laravel-otp/zipball/387284ce87488398dea992f9e7781f707f6f1af4",
+                "reference": "387284ce87488398dea992f9e7781f707f6f1af4",
                 "shasum": ""
             },
             "require": {
-                "andydefer/laravel-repository": "^2.17.37",
+                "andydefer/laravel-repository": "^2.17.38",
                 "laravel/framework": "^12.0|^13.0|^14.0|^15.0",
                 "php": "^8.2"
             },
@@ -697,22 +697,22 @@
             "description": "Laravel package providing OTP (One-Time Password) management with Repository pattern, DTOs, Enums, and Value Objects.",
             "support": {
                 "issues": "https://github.com/andydefer/laravel-otp/issues",
-                "source": "https://github.com/andydefer/laravel-otp/tree/v1.3.21"
+                "source": "https://github.com/andydefer/laravel-otp/tree/v1.3.22"
             },
-            "time": "2026-10-21T08:58:35+00:00"
+            "time": "2026-11-28T11:52:56+00:00"
         },
         {
             "name": "andydefer/laravel-repository",
-            "version": "v2.17.37",
+            "version": "v2.17.38",
             "source": {
                 "type": "git",
                 "url": "https://github.com/andydefer/laravel-repository.git",
-                "reference": "a134908918b7a55c02d5cc51dfa338ca60f430cc"
+                "reference": "bf04c137a94ab63b7faa5459cdc29d5bd56ce908"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/andydefer/laravel-repository/zipball/a134908918b7a55c02d5cc51dfa338ca60f430cc",
-                "reference": "a134908918b7a55c02d5cc51dfa338ca60f430cc",
+                "url": "https://api.github.com/repos/andydefer/laravel-repository/zipball/bf04c137a94ab63b7faa5459cdc29d5bd56ce908",
+                "reference": "bf04c137a94ab63b7faa5459cdc29d5bd56ce908",
                 "shasum": ""
             },
             "require": {
@@ -752,28 +752,28 @@
             "description": "A lightweight, type-safe repository pattern implementation for Laravel",
             "support": {
                 "issues": "https://github.com/andydefer/laravel-repository/issues",
-                "source": "https://github.com/andydefer/laravel-repository/tree/v2.17.37"
+                "source": "https://github.com/andydefer/laravel-repository/tree/v2.17.38"
             },
-            "time": "2026-10-21T08:56:23+00:00"
+            "time": "2026-11-28T11:50:16+00:00"
         },
         {
             "name": "andydefer/laravel-task",
-            "version": "v4.15.37",
+            "version": "v4.15.38",
             "source": {
                 "type": "git",
                 "url": "https://github.com/andydefer/laravel-task.git",
-                "reference": "99c859c5cfb07899d4c6156c2c847a571562f38b"
+                "reference": "8bc421296845396624016ef2862ecd2839a989d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/andydefer/laravel-task/zipball/99c859c5cfb07899d4c6156c2c847a571562f38b",
-                "reference": "99c859c5cfb07899d4c6156c2c847a571562f38b",
+                "url": "https://api.github.com/repos/andydefer/laravel-task/zipball/8bc421296845396624016ef2862ecd2839a989d2",
+                "reference": "8bc421296845396624016ef2862ecd2839a989d2",
                 "shasum": ""
             },
             "require": {
                 "andydefer/laravel-directive": "^3.67.18",
                 "andydefer/laravel-logger": "^3.10.1",
-                "andydefer/laravel-repository": "^2.17.37",
+                "andydefer/laravel-repository": "^2.17.38",
                 "laravel/framework": "^12.0|^13.0|^14.0|^15.0",
                 "php": ">=8.1",
                 "ramsey/uuid": "^4.7",
@@ -812,9 +812,9 @@
             "description": "A lightweight, file-based task system for Laravel with async execution, recurring tasks, and JSONL storage",
             "support": {
                 "issues": "https://github.com/andydefer/laravel-task/issues",
-                "source": "https://github.com/andydefer/laravel-task/tree/v4.15.37"
+                "source": "https://github.com/andydefer/laravel-task/tree/v4.15.38"
             },
-            "time": "2026-10-25T02:23:50+00:00"
+            "time": "2026-11-28T11:54:27+00:00"
         },
         {
             "name": "andydefer/php-client",
